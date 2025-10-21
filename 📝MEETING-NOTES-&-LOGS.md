@@ -1,0 +1,1 @@
+First meeting (spinning up) [October 16, 2025](https://github.com/JustinAlkire/CodeBlooded/issues/1)
