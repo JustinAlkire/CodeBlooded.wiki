@@ -1,7 +1,7 @@
 # Official list of unofficial things
 
 ## ⏰**Real-Time availability sync**
-* We would love to be able to have students drop their booking and see it update in real time so someone else could book that time slot, c
+* We would love to be able to have students drop their booking and see it update in real time so someone else could book that time slot
 
 ## 📋 Professor Dashboard
 * We wanted to build out an entire professor side of the page where they could dynamically add custom time blocks 15/30/45/1hr sessions and allow them to plan their time better
