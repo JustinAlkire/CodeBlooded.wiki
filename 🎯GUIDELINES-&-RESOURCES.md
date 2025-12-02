@@ -1,3 +1,3 @@
-Singular pages for specific things like using Mongoose, CI/CD, …
+# CI/CD config
 
-Have Matthew help lay this all out for CI/CD creation 
+[The best guide ever](https://github.com/Matthewwisee/write-ups/wiki/Deploying-webpage-via-google-cloud-and-github)
